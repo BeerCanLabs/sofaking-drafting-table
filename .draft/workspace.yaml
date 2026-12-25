@@ -9,7 +9,7 @@ repository:
   name: sofaking-drafting-table
   defaultBranch: main
 framework:
-  source: https://github.com/getdraft/draftsman.git
+  source: https://github.com/BeerCanLabs/draftsman.git
   vendoredPath: .draft/framework
   updatePolicy: explicit
   updateWorkflow: enabled
